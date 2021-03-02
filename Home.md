@@ -39,3 +39,9 @@ Tensor<Spacetime,Spin,Color> scalarCpuSpinColorTensor; //Scalar CPU case
 Tensor<FusedSpacetime,Spin,Color,FusedBlock> SimdCpuSpinColorTensor; //SIMD CPU case
 Tensor<Spin,Color,Spacetime> GpuSpinColorTensor; //SIMD CPU case
 ```
+
+# Going by tasks
+
+## Computing the plaquette of a gauge configuration
+
+
