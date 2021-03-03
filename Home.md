@@ -44,4 +44,15 @@ Tensor<Spin,Color,Spacetime> GpuSpinColorTensor; //SIMD CPU case
 
 ## Computing the plaquette of a gauge configuration
 
+```cpp
+GaugeConf conf;
+loadConf(conf,"conf");
+```
 
+* Structure to be used: `GaugeConf` is a `Field<LorentzSU3Comps>`
+
+* `Field<Comps>` is a `Tensor` with components `Comps` _and_ an appropriate SpaceTime layout, e.g. Serializable, SIMD_Cpu, Gpu
+
+* A `Tensor` can be allocated explicitly on CPU, or the location can be specified explicitly
+
+* A different layout is used in the loading
