@@ -56,3 +56,14 @@ loadConf(conf,"conf");
 * A `Tensor` can be allocated explicitly on CPU, or the location can be specified explicitly
 
 * A different layout is used in the loading
+
+# Geometry
+
+##Hypercube
+
+An Hypercube contains the notion of a n-dimensional cube, with a
+given type to hold the index running on it, periodic or
+non-periodic BC. It contains the functionalities to compute
+volume, surface, bulk, to get the coordinates of a lexicographic
+site and the site given its coordinates. These can be hashed,
+such that the calculation is done at initialization only.
